@@ -1,4 +1,4 @@
-### Hi, I'm Selin 👋
+### Hi, I'm Kaan 👋
 
 I build small, shipped products around **SQL, DevOps and automation** — things people can actually open and use.
 
